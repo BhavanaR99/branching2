@@ -1,0 +1,6 @@
+explanation ,-b,-m,-u
+-b means branch
+-m means message
+-u means upstream
+-d means delete branch
+-D means force delete
