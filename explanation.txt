@@ -1,0 +1,14 @@
+GIT FLAGS EXPLANATION
+
+1. -b (Branch)
+Tells Git to create a brand new branch and instantly switch your terminal into it.
+
+2. -m (Message)
+Lets you add a short description to your commit right in the terminal instead of opening a text editor.
+
+3. -u (Upstream)
+Links your local branch to the online GitHub repository the very first time you push.
+
+4. -d / -D (Delete)
+-d is a safe delete (warns you if unmerged). 
+-D is a force delete (deletes no matter what).
